@@ -1,3 +1,3 @@
-module github.com/hanzoai/types
+module hanzo.ai/types
 
 go 1.26.8
